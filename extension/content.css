@@ -1,0 +1,37 @@
+/* =========================================================
+   Tap to Read — styles injected into web.whatsapp.com
+   Every class starts with "ttr-" so we can never accidentally
+   clash with WhatsApp's own class names.
+   ========================================================= */
+
+.ttr-btn{
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  width:100%; margin-top:8px;
+  border:1px solid #7c5cff; background:rgba(124,92,255,.14); color:#c9b8ff;
+  border-radius:8px; padding:7px 10px;
+  font:600 13px/1 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  cursor:pointer;
+}
+.ttr-btn:hover{ background:rgba(124,92,255,.26); }
+.ttr-btn[disabled]{ cursor:default; opacity:.7; }
+
+.ttr-card{
+  margin-top:8px; padding:10px 12px;
+  border-left:3px solid #7c5cff; border-radius:0 8px 8px 0;
+  background:rgba(124,92,255,.09);
+  font:14px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color:#e3e6e8;
+}
+.ttr-card-head{
+  font:700 10.5px/1 -apple-system, sans-serif; letter-spacing:.5px;
+  text-transform:uppercase; color:#b9a8ff; margin-bottom:6px;
+}
+.ttr-card-foot{
+  margin-top:8px; font-size:11px; color:#9a8fc9;
+  display:flex; gap:12px; align-items:center;
+}
+.ttr-card-foot button{
+  background:none; border:0; padding:0; color:inherit; font:inherit; cursor:pointer;
+}
+.ttr-card-foot button:hover{ color:#c9b8ff; }
+.ttr-err{ color:#f2a2a2; }

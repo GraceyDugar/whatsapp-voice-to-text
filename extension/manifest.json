@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+
+  "name": "Tap to Read — WhatsApp voice notes as text",
+  "description": "Turns WhatsApp Web voice notes into text you can read in a meeting.",
+  "version": "0.1.0",
+
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tap to Read"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "permissions": ["storage"]
+}

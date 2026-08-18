@@ -1,0 +1,15 @@
+# Never commit API keys
+extension/secrets.js
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node (if you add tooling later)
+node_modules/

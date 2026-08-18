@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body{
+    width:260px; margin:0; padding:16px;
+    font:14px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    background:#111b21; color:#e9edef;
+  }
+  h1{ font-size:15px; margin:0 0 4px; }
+  p{ font-size:12px; color:#8696a0; margin:0 0 14px; }
+  .row{ display:flex; align-items:center; justify-content:space-between;
+        padding:10px 0; border-top:1px solid #222d34; font-size:13px; }
+  .dot{ width:8px; height:8px; border-radius:50%; background:#7c5cff; display:inline-block; margin-right:6px; }
+  a{ color:#7c5cff; font-size:12px; text-decoration:none; }
+</style>
+</head>
+<body>
+  <h1><span class="dot"></span>Tap to Read</h1>
+  <p>Voice notes on WhatsApp Web, as text you can read.</p>
+
+  <div class="row"><span>Status</span><b id="status">Demo mode</b></div>
+  <div class="row"><span>Open</span><a href="https://web.whatsapp.com" target="_blank">web.whatsapp.com →</a></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
