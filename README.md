@@ -8,8 +8,9 @@ Tap to Read turns that voice note into text, right inside the chat.
 
 ![demo](docs/screenshot.png)
 
----
 
+
+---
 ## What's in this repo
 
 ```
